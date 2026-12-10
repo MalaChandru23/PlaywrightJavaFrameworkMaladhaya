@@ -1,0 +1,11 @@
+[
+  {
+    "email": "user@yahoo.com",
+    "password": "password123"
+  },
+
+  {
+    "email": "user@gmail.com",
+    "password":"pwd@12"
+  }
+]
