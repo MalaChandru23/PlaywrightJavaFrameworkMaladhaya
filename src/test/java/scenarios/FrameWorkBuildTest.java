@@ -50,12 +50,6 @@ public class FrameWorkBuildTest extends BaseTest {
         int seatsNumAfterbooking =eventsPage1.getSeatsCount(targetCardafter);
         Assert.assertTrue(seatsNumbeforebooking > seatsNumAfterbooking);
 
-
-
-
-
-
-
     }
 
 }
