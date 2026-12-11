@@ -19,7 +19,7 @@ public class UIValidationTestContinuation {
 
     public void setup() {
        playwright= Playwright.create();
-       browser = playwright.chromium().launch(new BrowserType.LaunchOptions().setHeadless(false));
+       browser = playwright.chromium().launch(new BrowserType.LaunchOptions().setHeadless(true));
        page= browser.newPage();
        page.navigate("https://rahulshettyacademy.com/AutomationPractise/");
        page.setDefaultTimeout(5000);
