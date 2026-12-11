@@ -90,7 +90,7 @@ public class MockWebTest {
         ));
         page.getByRole(AriaRole.BUTTON,new Page.GetByRoleOptions().setName("View Details")).first().click();
 
-        assertThat(page.getByText("Access Denied")).isVisible();
+        assertThat(page.getByText("Booking not found")).isVisible();
 
 
     }
